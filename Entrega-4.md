@@ -4,7 +4,7 @@ Estado: Aprobada.
 
 ### Asistencia ✅ ❌ 
 - Camila Gonzales ✅
-- Ana Victoria Zarate Cruz 
+- Ana Victoria Zarate Cruz ❌
 - Mateo Cabrera Rodriguez ✅
 - Pilar Paz Blanco ✅
 

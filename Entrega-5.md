@@ -2,7 +2,7 @@ Entrega 5
 
 Estado: Aprobada.
 
-Asistencia ✅ ❌
+### Asistencia ✅ ❌
 Camila Gonzales ✅
 Ana Victoria Zarate Cruz ✅
 Mateo Cabrera Rodriguez ✅
